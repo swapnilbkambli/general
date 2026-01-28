@@ -1,0 +1,1 @@
+curl -s -X GET "http://localhost:8082/v3/clusters/<cluster_id>/brokers" | jq '.data[] | {broker_id: .broker_id, partition_count: .partitions.related}'
